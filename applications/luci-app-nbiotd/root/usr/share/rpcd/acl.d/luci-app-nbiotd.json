@@ -1,0 +1,12 @@
+{
+	"luci-app-nbiotd": {
+		"description": "NB-IoT daemon: link settings, status, AT diagnostics",
+		"read": {
+			"uci": [ "nbiotd" ],
+			"ubus": { "nbiotd": [ "status", "probe_result" ] }
+		},
+		"write": {
+			"ubus": { "nbiotd": [ "config_set", "reconnect", "reset", "at", "probe" ] }
+		}
+	}
+}

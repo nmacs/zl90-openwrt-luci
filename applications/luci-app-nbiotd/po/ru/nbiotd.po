@@ -1,0 +1,387 @@
+# Russian translation for luci-app-nbiotd
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-nbiotd\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-03 18:52+0300\n"
+"Last-Translator: nbiotd\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 2.3\n"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:37
+msgid "APN"
+msgstr "APN"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:41
+msgid "APN password"
+msgstr "Пароль APN"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:39
+msgid "APN user"
+msgstr "Пользователь APN"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-diag.js:84
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:54
+msgid "AT Diagnostics"
+msgstr "Диагностика AT"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:92
+msgid "AT modes"
+msgstr "Режимы AT"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:96
+msgid "Application heartbeat, seconds"
+msgstr "Прикладной heartbeat, сек"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:66
+msgid "Baud rate"
+msgstr "Скорость, бод"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:91
+msgid "Buffers up/down"
+msgstr "Буферы up/down"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-diag.js:66
+msgid "Command"
+msgstr "Команда"
+
+# ------------------------------------------------------------------
+# AT diagnostics page
+# ------------------------------------------------------------------
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-diag.js:85
+msgid ""
+"Commands share the queue with bridge traffic. For a clean test, disable the "
+"service on the Settings page first — the modem port stays open for the "
+"console."
+msgstr ""
+"Команды идут в общей очереди с трафиком моста. Для чистого эксперимента "
+"сначала выключите службу на странице настроек — порт модема останется "
+"открытым для консоли."
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:72
+msgid "Data bits"
+msgstr "Биты данных"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:63
+msgid "Device"
+msgstr "Устройство"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:60
+msgid "Discard data when no client is connected"
+msgstr "Отбрасывать данные, если клиент не подключён"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:45
+msgid "Enable if the module does not support DNS"
+msgstr "Включите, если модуль не поддерживает DNS"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:32
+msgid "Enable service"
+msgstr "Включить службу"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:70
+msgid "FSM state"
+msgstr "Состояние FSM"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:53
+msgid "GPIO reset requested"
+msgstr "Запрошен сброс по GPIO"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:53
+msgid "Hardware reset"
+msgstr "Аппаратный сброс"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:100
+msgid "Heartbeat payload"
+msgstr "Данные heartbeat"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:102
+msgid "Heartbeat payload is hex"
+msgstr "Данные heartbeat в HEX"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:76
+msgid "IMEI / IMSI / ICCID"
+msgstr "IMEI / IMSI / ICCID"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:73
+msgid "Last error"
+msgstr "Последняя ошибка"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:52
+msgid "Listen address"
+msgstr "Адрес прослушивания"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:56
+msgid "Listen port"
+msgstr "Порт прослушивания"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:48
+msgid "Local Endpoint"
+msgstr "Локальная сторона"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:88
+msgid "Local endpoint"
+msgstr "Локальная сторона"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:49
+msgid "Mode"
+msgstr "Режим"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:75
+msgid "Modem"
+msgstr "Модем"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:90
+msgid "Modem liveness check (AT), seconds"
+msgstr "Проверка живости модема (AT), сек"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:78
+msgid "Module IP"
+msgstr "IP-адрес модуля"
+
+# ------------------------------------------------------------------
+# Settings page
+# ------------------------------------------------------------------
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:23
+msgid "NB-IoT Bridge"
+msgstr "Мост NB-IoT"
+
+#: applications/luci-app-nbiotd/luasrc/controller/nbiotd.lua:10
+msgid "NB-IoT Diagnostic"
+msgstr "NB-IoT Диагностика"
+
+#: applications/luci-app-nbiotd/luasrc/controller/nbiotd.lua:4
+msgid "NB-IoT Network"
+msgstr "NB-IoT Сеть"
+
+# ------------------------------------------------------------------
+# Status page
+# ------------------------------------------------------------------
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:50
+#: applications/luci-app-nbiotd/luasrc/controller/nbiotd.lua:7
+msgid "NB-IoT Status"
+msgstr "NB-IoT Состояние"
+
+#: applications/luci-app-nbiotd/root/usr/share/rpcd/acl.d/luci-app-nbiotd.json:3
+msgid "NB-IoT daemon: link settings, status, AT diagnostics"
+msgstr "NB-IoT демон: настройки соединения, статус, диагностика AT-команд"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:93
+msgid "Network registration timeout, seconds"
+msgstr "Таймаут регистрации в сети, сек"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:86
+msgid "Online for"
+msgstr "Онлайн уже"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:77
+msgid "Parity"
+msgstr "Чётность"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-diag.js:107
+msgid "Probe Results"
+msgstr "Результаты пробника"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-diag.js:100
+msgid "Probe command set"
+msgstr "Опросить набор команд"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:52
+msgid "Reconnect"
+msgstr "Переподключить"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:52
+msgid "Reconnect requested"
+msgstr "Запрошено переподключение"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:74
+msgid "Reconnects"
+msgstr "Переподключений"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:77
+msgid "Registration"
+msgstr "Регистрация"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:150
+msgid "Rejected:"
+msgstr "Отклонено:"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:89
+msgid "Reliability"
+msgstr "Надёжность"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:28
+msgid "Remote Link"
+msgstr "Удалённый канал"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:33
+msgid "Remote host / IPv4"
+msgstr "Удалённый хост / IPv4"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:35
+msgid "Remote port"
+msgstr "Удалённый порт"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:84
+msgid "Remote server"
+msgstr "Удалённый сервер"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:44
+msgid "Resolve hostname on the router"
+msgstr "Разрешать имя хоста на роутере"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-diag.js:68
+msgid "Response"
+msgstr "Ответ"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-diag.js:67
+msgid "Result"
+msgstr "Результат"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-diag.js:91
+msgid "Send"
+msgstr "Отправить"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:87
+msgid "Sent / received"
+msgstr "Передано / принято"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:51
+msgid "Serial port"
+msgstr "Последовательный порт"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:71
+msgid "Service"
+msgstr "Служба"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:57
+msgid "Service Log"
+msgstr "Журнал службы"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:72
+msgid "Service uptime"
+msgstr "Время работы службы"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:147
+msgid "Settings saved and applied"
+msgstr "Настройки сохранены и применены"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:79
+msgid "Signal RSRP / RSRQ"
+msgstr "Сигнал RSRP / RSRQ"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:80
+msgid "Signal level"
+msgstr "Уровень сигнала"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-diag.js:87
+msgid ""
+"Start with AT+CLAC (list all supported commands). The probe uses test "
+"commands (AT+XXX=?) which only report syntax and do not open sockets."
+msgstr ""
+"Начните с AT+CLAC (список всех поддерживаемых команд). Пробник использует "
+"тестовые команды (AT+XXX=?), которые только сообщают синтаксис и не "
+"открывают сокеты."
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:83
+msgid "Stop bits"
+msgstr "Стоп-биты"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:50
+msgid "TCP server (listen)"
+msgstr "TCP-сервер (прослушивание)"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:24
+msgid ""
+"Transparent bridge between the NB-IoT module TCP socket and a local TCP port "
+"or serial port. Hardware parameters and the AT profile live in the hardware/"
+"profile sections of /etc/config/nbiotd and cannot be changed from the web "
+"interface. Settings are applied immediately."
+msgstr ""
+"Прозрачный мост между TCP-сокетом модуля NB-IoT и локальным TCP-портом или "
+"последовательным портом. Аппаратные параметры и профиль AT находятся в "
+"секциях hardware/profile файла /etc/config/nbiotd и не могут быть изменены "
+"из веб-интерфейса. Настройки применяются сразу."
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-settings.js:97
+msgid ""
+"WARNING: inserts bytes into the transparent stream. Keep 0 for binary "
+"protocols!"
+msgstr ""
+"ВНИМАНИЕ: вставляет байты в прозрачный поток. Для бинарных протоколов "
+"держите 0!"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:90
+msgid "client:"
+msgstr "клиент:"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:85
+msgid "connected"
+msgstr "подключён"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:67
+msgid "denied"
+msgstr "регистрация отклонена"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:71
+msgid "disabled"
+msgstr "выключена"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:71
+msgid "enabled"
+msgstr "включена"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:90
+msgid "none"
+msgstr "нет"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:85
+msgid "not connected"
+msgstr "не подключён"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:66
+msgid "not registered"
+msgstr "не зарегистрирован"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:66
+msgid "registered (home)"
+msgstr "зарегистрирован (домашняя сеть)"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:67
+msgid "registered (roaming)"
+msgstr "зарегистрирован (роуминг)"
+
+#: applications/luci-app-nbiotd/htdocs/luci-static/resources/view/nbiotd-status.js:66
+msgid "searching"
+msgstr "поиск сети"
+
+#~ msgid "Hardware port"
+#~ msgstr "Аппаратный порт"
+
+# ------------------------------------------------------------------
+# Status page
+# ------------------------------------------------------------------
+#, fuzzy
+#~| msgid "NB-IoT Status"
+#~ msgid "NBIoT Status"
+#~ msgstr "Состояние NB-IoT"
+
+#~ msgid "profile"
+#~ msgstr "профиль"
+
+# ------------------------------------------------------------------
+# Menu (menu.d/luci-app-nbiotd.json titles are translated by LuCI)
+# ------------------------------------------------------------------
+#~ msgid "NB-IoT"
+#~ msgstr "NB-IoT"
+
+#~ msgid "Status"
+#~ msgstr "Состояние"
+
+#~ msgid "Settings"
+#~ msgstr "Настройки"
