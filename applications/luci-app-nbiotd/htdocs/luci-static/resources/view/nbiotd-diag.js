@@ -16,10 +16,10 @@ return view.extend({
 		var inp = E('input', {
 			'class': 'cbi-input-text',
 			'style': 'width:26em',
-			'placeholder': 'AT+CLAC',
-			'value': 'AT+CLAC'
+			'placeholder': 'AT',
+			'value': 'AT'
 		});
-		var tmo = E('input', { 'class': 'cbi-input-text', 'style': 'width:6em', 'value': '8000' });
+		var tmo = E('input', { 'class': 'cbi-input-text', 'style': 'width:6em', 'value': '5000' });
 		var tbl = E('table', { 'class': 'table' });
 		var hist = [];
 		var probing = false;
@@ -33,9 +33,18 @@ return view.extend({
 
 		function send() {
 			var cmd = inp.value.trim();
-			if (!cmd) return Promise.resolve();
-			push('>> ' + cmd);
-			return callAt({ cmd: cmd, timeout: parseInt(tmo.value, 10) || 5000 }).then(function (r) {
+			if (!cmd)
+				return Promise.resolve();
+
+			var t = parseInt(tmo.value, 10);
+			if (!(t >= 500 && t <= 60000))
+				t = 5000;
+
+			push('-> ' + cmd);
+
+			/* Positional call: params:['cmd','timeout'] maps args by position */
+			return callAt(cmd, t).then(function (r) {
+				r = r || {};
 				(r.response || []).forEach(function (l) { push('<< ' + l); });
 				push('== ' + (r.ok ? 'OK' : (r.result === -1 ? 'TIMEOUT' : 'ERROR')));
 			}).catch(function (e) {
@@ -59,8 +68,10 @@ return view.extend({
 		}
 
 		poll.add(function () {
-			if (!probing) return Promise.resolve();
+			if (!probing)
+				return Promise.resolve();
 			return callRes().then(function (r) {
+				r = r || {};
 				while (tbl.firstChild) tbl.removeChild(tbl.firstChild);
 				tbl.appendChild(E('tr', { 'class': 'tr cbi-rowstyle-1' }, [
 					E('th', { 'class': 'th' }, _('Command')),
@@ -76,16 +87,15 @@ return view.extend({
 							it.response || '')
 					]));
 				});
-				if (!r.running) probing = false;
+				if (!r.running)
+					probing = false;
 			});
 		}, 2);
 
 		return E('div', {}, [
 			E('h2', {}, _('AT Diagnostics')),
-			E('p', {}, _('Commands share the queue with bridge traffic. For a clean test, disable the service ' +
-				'on the Settings page first — the modem port stays open for the console.')),
-			E('p', {}, _('Start with AT+CLAC (list all supported commands). The probe uses test commands ' +
-				'(AT+XXX=?) which only report syntax and do not open sockets.')),
+			E('p', {}, _('Commands share the queue with bridge traffic. For a clean test, clear the remote ' +
+				'host and port on the Settings page — the daemon stays running and the modem port stays open.')),
 			E('div', { 'style': 'margin:.5em 0' }, [
 				inp, ' ', tmo, ' ',
 				E('button', { 'class': 'cbi-button cbi-button-action', 'click': send }, _('Send')),
@@ -94,14 +104,14 @@ return view.extend({
 					'class': 'cbi-button cbi-button-apply',
 					'click': function () {
 						probing = true;
-						push('== starting AT dialect probe');
+						push('== starting AT probe');
 						return callProb();
 					}
 				}, _('Probe command set'))
 			]),
 			E('div', { 'style': 'margin:.5em 0' }, [
 				preset('AT'), preset('ATI'), preset('AT+CGMR'),
-				preset('AT+CPIN?'), preset('AT+CEREG?'), preset('AT+CGPADDR=1')
+				preset('AT+CPIN?'), preset('AT+CEREG?'), preset('AT+SKTSTATUS=0')
 			]),
 			out,
 			E('h3', {}, _('Probe Results')),
