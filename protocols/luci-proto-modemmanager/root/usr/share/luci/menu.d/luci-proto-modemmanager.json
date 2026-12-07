@@ -7,7 +7,14 @@
 			"path": "modemmanager/status"
 		},
 		"depends": {
-			"acl": [ "luci-proto-modemmanager" ]
+			"acl": [ "luci-proto-modemmanager" ],
+			"uci": {
+				"network": {
+					"@interface": {
+						"proto": "modemmanager"
+					}
+				}
+			}
 		}
 	}
 }
