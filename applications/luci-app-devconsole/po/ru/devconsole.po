@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"X-Generator: Poedit 2.3\n"
+
+#: applications/luci-app-devconsole/htdocs/luci-static/resources/view/devconsole.js:16
+msgid ""
+"Allow system login via UART. Disable to free the serial port for user "
+"applications."
+msgstr ""
+"Разрешить вход в систему (login) через UART. При отключении порт "
+"освобождается для пользовательских программ."
+
+#: applications/luci-app-devconsole/htdocs/luci-static/resources/view/devconsole.js:19
+msgid "Baud rate"
+msgstr "Скорость"
+
+#: applications/luci-app-devconsole/htdocs/luci-static/resources/view/devconsole.js:10
+msgid ""
+"Configure the serial port operating mode. When disabled, the port is "
+"released for regular /dev/tty* usage."
+msgstr ""
+"Управление режимом работы последовательного порта. Если консоль "
+"отключена, порт доступен системе как обычный /dev/tty*."
+
+#: applications/luci-app-devconsole/luasrc/controller/devconsole.lua:4
+msgid "Console"
+msgstr "Консоль"
+
+#: applications/luci-app-devconsole/htdocs/luci-static/resources/view/devconsole.js:9
+msgid "Device Console"
+msgstr "Консоль устройства"
+
+#: applications/luci-app-devconsole/htdocs/luci-static/resources/view/devconsole.js:15
+msgid "Enable system console"
+msgstr "Активировать системную консоль"
+
+#: applications/luci-app-devconsole/root/usr/share/rpcd/acl.d/luci-app-devconsole.json:3
+msgid "Grant UCI access for Device Console configuration"
+msgstr ""
+
+#: applications/luci-app-devconsole/htdocs/luci-static/resources/view/devconsole.js:12
+msgid "Port Settings"
+msgstr "Настройки порта"

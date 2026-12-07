@@ -1,0 +1,11 @@
+{
+	"luci-app-devconsole": {
+		"description": "Grant UCI access for Device Console configuration",
+		"read": {
+			"uci": [ "devconsole" ]
+		},
+		"write": {
+			"uci": [ "devconsole" ]
+		}
+	}
+}
