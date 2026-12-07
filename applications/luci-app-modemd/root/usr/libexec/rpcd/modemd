@@ -1,0 +1,106 @@
+#!/bin/sh
+# rpcd exec plugin. The ubus object name equals this file name: "modemd".
+. /usr/share/libubox/jshn.sh
+
+MD=/usr/sbin/modemd
+HOOK=/usr/libexec/modemd/sms-commands
+LOG=/tmp/modemd/sms-commands.log
+
+emit_err() {
+	json_init
+	json_add_string error "$1"
+	json_dump
+	json_cleanup
+	exit 0
+}
+
+case "$1" in
+list)
+	cat <<'EOF'
+{
+	"status": {},
+	"sims": {},
+	"gpio": {},
+	"at": { "arg": "str" },
+	"switch": { "arg": "str" },
+	"reset": {},
+	"redial": {},
+	"reload": {},
+	"loglevel": { "arg": "str" },
+	"sms_list": { "arg": "str", "limit": 0 },
+	"sms_send": { "to": "str", "text": "str" },
+	"sms_outbox": {},
+	"sms_sync": {},
+	"sms_mark": { "id": 0 },
+	"sms_delete": { "id": 0 },
+	"sms_ctrl_log": {},
+	"sms_ctrl_clear": {},
+	"sms_ctrl_test": { "sender": "str", "text": "str" }
+}
+EOF
+	;;
+
+call)
+	method="$2"
+	args="$(cat)"
+	[ -n "$args" ] || args='{}'
+
+	case "$method" in
+	sms_ctrl_log)
+		if [ -s "$LOG" ]; then
+			awk '{ a[NR]=$0 } END {
+				printf "{\"entries\":[";
+				n=0;
+				for (i=NR; i>=1 && n<120; i--) { if (n) printf ","; printf "%s", a[i]; n++ }
+				printf "]}\n";
+			}' "$LOG"
+		else
+			printf '{"entries":[]}\n'
+		fi
+		;;
+
+	sms_ctrl_clear)
+		: > "$LOG" 2>/dev/null
+		rm -f /tmp/modemd/sms-rl/* 2>/dev/null
+		printf '{"ok":true}\n'
+		;;
+
+	sms_ctrl_test)
+		[ -x "$HOOK" ] || emit_err "sms-commands hook is missing"
+		json_load "$args" >/dev/null 2>&1 || emit_err "bad arguments"
+		json_get_var t_sender sender
+		json_get_var t_text text
+		json_cleanup
+		[ -n "$t_sender" ] || t_sender="+70000000000"
+		[ -n "$t_text" ] || emit_err "empty command"
+
+		json_init
+		json_add_string from "$t_sender"
+		json_add_string text "$t_text"
+		json_add_string sim "test"
+		json_add_string ts "$(date '+%Y-%m-%d %H:%M:%S')"
+		json_add_int id 0
+		payload="$(json_dump)"
+		json_cleanup
+
+		out="$(printf '%s\n' "$payload" | MODEMD_SMS_DRYRUN=1 "$HOOK" 2>&1)"
+
+		json_init
+		json_add_string sender "$t_sender"
+		json_add_string command "$t_text"
+		json_add_string reply "$out"
+		json_dump
+		json_cleanup
+		;;
+
+	*)
+		[ -x "$MD" ] || emit_err "modemd binary is missing"
+		json_load "$args" >/dev/null 2>&1 || emit_err "bad arguments"
+		json_add_string cmd "$method"
+		req="$(json_dump)"
+		json_cleanup
+		printf '%s\n' "$req" | "$MD" -C -
+		;;
+	esac
+	;;
+esac

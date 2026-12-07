@@ -1,0 +1,7 @@
+include $(TOPDIR)/rules.mk
+
+LUCI_TITLE:=LuCI support for modemd (dual-SIM LTE)
+
+include ../../luci.mk
+
+# call BuildPackage - OpenWrt buildroot signature

@@ -1,0 +1,1556 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-modemd 2.2.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n"
+"%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 2.3\n"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:179
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:533
+msgid "%d characters · %d parts"
+msgstr "%d символов · %d частей"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:495
+msgid "%d update(s) held"
+msgstr "Удержано обновлений: %d"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:585
+msgid "(no reply — command ignored)"
+msgstr "(нет ответа — команда проигнорирована)"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:80
+msgid "0 = wait for at least one port and let the count settle."
+msgstr "0 = ждать хотя бы один порт и дать счётчику стабилизироваться."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:176
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:203
+msgid "0 characters · 0 parts"
+msgstr "0 символов · 0 частей"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:239
+msgid "0 disables returning to a higher priority SIM."
+msgstr "0 отключает возврат к SIM с более высоким приоритетом."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:75
+msgid "4–8 digits. Three wrong attempts lock the card."
+msgstr "4–8 цифр. Три неверные попытки блокируют карту."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:301
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:72
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:497
+msgid "APN"
+msgstr "APN"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:100
+msgid "AT command timeout, s"
+msgstr "Таймаут AT-команд, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:86
+msgid "AT port probe attempts"
+msgstr "Попытки опроса AT-порта"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:419
+msgid "Absent"
+msgstr "Отсутствует"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:613
+msgid "Accepted forms"
+msgstr "Допустимые формы"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:614
+msgid "Access"
+msgstr "Доступ"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:270
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:234
+msgid "Action"
+msgstr "Действие"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:424
+msgid "Active"
+msgstr "Активна"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:189
+msgid "Active SIM"
+msgstr "Активная SIM"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:126
+msgid "Address acquisition"
+msgstr "Получение адреса"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:73
+msgid "Aliases: user, login, username, u."
+msgstr "Псевдонимы: user, login, username, u."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:247
+msgid "All"
+msgstr "Все"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:270
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:378
+msgid "All probes"
+msgstr "Все проверки"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:439
+msgid "Allow setup while unconfigured"
+msgstr "Разрешить настройку при отсутствии конфигурации"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:220
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:445
+msgid "Allowed senders"
+msgstr "Разрешённые отправители"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:269
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:378
+msgid "Any probe"
+msgstr "Любая проверка"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:471
+msgid "Apply failed:"
+msgstr "Не удалось применить:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:64
+msgid "Apply the same fields to every slot."
+msgstr "Применить те же поля ко всем слотам."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:39
+msgid "Applying APN, authentication and radio mode."
+msgstr "Применение APN, аутентификации и режима радио."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:43
+msgid "Asking the module for an address over DHCP."
+msgstr "Запрос адреса у модуля по DHCP."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:303
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:76
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:507
+msgid "Authentication"
+msgstr "Аутентификация"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:186
+msgid "Auto"
+msgstr "Авто"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:321
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:505
+msgid "Automatic"
+msgstr "Автоматически"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:45
+msgid "Automatic detection uses AT+CGMM and the USB vendor ID."
+msgstr "Автоопределение использует AT+CGMM и USB Vendor ID."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:46
+msgid "Backing off"
+msgstr "Пауза перед повтором"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:233
+msgid "Backoff"
+msgstr "Пауза"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:207
+msgid "Band / Mode"
+msgstr "Диапазон / режим"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:420
+msgid "Blocked for %d s"
+msgstr "Заблокирована на %d с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:33
+msgid "Booting module"
+msgstr "Запуск модуля"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:63
+msgid "Both slots in a single message. A slot token starts a new block."
+msgstr "Оба слота в одном сообщении. Токен слота начинает новый блок."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:335
+msgid "Bring-up attempts per SIM"
+msgstr "Попытки подключения на SIM"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:481
+msgid ""
+"Builds a single message that configures one or both slots and brings the device "
+"online. Empty fields are omitted, so the stored values are kept."
+msgstr ""
+"Создает одно сообщение, которое настраивает один или оба слота и выводит устройство "
+"в сеть. Пустые поля опускаются, поэтому сохраненные значения остаются."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:347
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:257
+msgid "Cancel"
+msgstr "Отмена"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:537
+msgid "Cannot reach the modemd daemon:"
+msgstr "Не удается связаться с демоном modemd:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:344
+msgid "Card detect GPIO"
+msgstr "GPIO обнаружения карты"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:226
+msgid "Card detect poll interval, ms"
+msgstr "Интервал опроса обнаружения карты, мс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:210
+msgid "Carrier IP"
+msgstr "IP оператора"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:255
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:361
+msgid "Check connectivity"
+msgstr "Проверка соединения"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:652
+msgid "Clear failed:"
+msgstr "Не удалось очистить:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:645
+msgid "Clear log"
+msgstr "Очистить журнал"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:571
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:612
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:665
+msgid "Command"
+msgstr "Команда"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:443
+msgid "Command PIN"
+msgstr "PIN команды"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:642
+msgid "Command log"
+msgstr "Журнал команд"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:650
+msgid "Command log cleared."
+msgstr "Журнал команд очищен."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:599
+msgid "Command reference"
+msgstr "Справочник команд"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:172
+msgid "Compose"
+msgstr "Новое сообщение"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:132
+msgid "Connecting…"
+msgstr "Подключение…"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:83
+msgid "Context number used for the data call."
+msgstr "Номер контекста, используемый для передачи данных."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:49
+msgid "Control AT port"
+msgstr "Управляющий AT-порт"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:544
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:550
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:509
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:515
+msgid "Copied."
+msgstr "Скопировано."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:516
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:467
+msgid "Copy"
+msgstr "Копировать"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:545
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:510
+msgid "Copy failed."
+msgstr "Не удалось скопировать."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:161
+msgid "Create"
+msgstr "Создать"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:138
+msgid "Create interface"
+msgstr "Создать интерфейс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:188
+msgid "Cyrillic is supported: messages are always sent as UCS2."
+msgstr "Кириллица поддерживается: сообщения всегда отправляются в UCS2."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:176
+msgid "DHCP pool end"
+msgstr "Конец пула DHCP"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:175
+msgid "DHCP pool start"
+msgstr "Начало пула DHCP"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:92
+msgid "DHCP timeout, s"
+msgstr "Таймаут DHCP, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:353
+msgid "Debounce, ms"
+msgstr "Антидребезг, мс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:250
+msgid "Default monitoring"
+msgstr "Мониторинг по умолчанию"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:101
+msgid "Delay before cutting power, ms"
+msgstr "Задержка перед отключением питания, мс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:342
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:349
+msgid "Delete"
+msgstr "Удалить"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:355
+msgid "Delete failed:"
+msgstr "Не удалось удалить:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:213
+msgid "Delete from modem after import"
+msgstr "Удалять из модема после импорта"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:344
+msgid "Delete message"
+msgstr "Удалить сообщение"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:345
+msgid "Delete this message from the local store?"
+msgstr "Удалить это сообщение из локального хранилища?"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:31
+msgid "Detaching from the network and saving settings before power is cut."
+msgstr "Отсоединение от сети и сохранение настроек перед снятием питания."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:232
+msgid "Detect only the active SIM"
+msgstr "Обнаруживать только активную SIM"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:356
+msgid "Detect only when active"
+msgstr "Обнаруживать только когда активна"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:42
+msgid "Dialling"
+msgstr "Установка соединения"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:81
+msgid "Display name"
+msgstr "Отображаемое имя"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:191
+msgid "Driver"
+msgstr "Драйвер"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:57
+msgid "Dump the stored profile of every slot (secrets masked)."
+msgstr "Вывести сохраненный профиль каждого слота (секреты скрыты)."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:615
+msgid "Effect"
+msgstr "Действие"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:198
+msgid "Enable SMS"
+msgstr "Включить SMS"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:436
+msgid "Enable remote commands"
+msgstr "Включить удалённые команды"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:295
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:84
+msgid "Enabled"
+msgstr "Включено"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:577
+msgid "Enter a command to run."
+msgstr "Введите команду для выполнения."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:195
+msgid "Enter a recipient and a message text."
+msgstr "Укажите получателя и текст сообщения."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:237
+msgid "Error"
+msgstr "Ошибка"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:583
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:588
+msgid "Error:"
+msgstr "Ошибка:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:217
+msgid "Executable that receives a JSON message on stdin."
+msgstr "Исполняемый файл, получающий JSON-сообщение на stdin."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:79
+msgid "Expected tty count"
+msgstr "Ожидаемое количество tty"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:262
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:367
+msgid "Failures before SIM switch"
+msgstr "Сбоев до переключения SIM"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:261
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:366
+msgid "Failures before modem reset"
+msgstr "Сбоев до сброса модема"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:260
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:365
+msgid "Failures before re-dial"
+msgstr "Сбоев до повторного дозвона"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:631
+msgid "Field"
+msgstr "Поле"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:532
+msgid "Fill at least one field."
+msgstr "Заполните хотя бы одно поле."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:299
+msgid "Filter commands…"
+msgstr "Фильтр команд…"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:267
+msgid "From / To"
+msgstr "От / Кому"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:290
+msgid "GPIO"
+msgstr "GPIO"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:174
+msgid "Gateway third octet"
+msgstr "Третий октет шлюза"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:288
+msgid "General"
+msgstr "Общие"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:515
+msgid "Generate"
+msgstr "Сгенерировать"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:106
+msgid "Graceful shutdown"
+msgstr "Корректное завершение работы"
+
+#: applications/luci-app-modemd/root/usr/share/rpcd/acl.d/luci-app-modemd.json:3
+msgid "Grant access to the LTE modem manager"
+msgstr "Доступ к менеджеру LTE-модема"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:27
+msgid "Hardware"
+msgstr "Оборудование"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:24
+msgid "Hardware and policy"
+msgstr "Оборудование и политики"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:312
+msgid "Hold responses while expanded"
+msgstr "Удерживать ответы, пока раскрыто"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:271
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:379
+msgid "ICMP only"
+msgstr "Только ICMP"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:275
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:382
+msgid "ICMP targets"
+msgstr "Цели ICMP"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:258
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:363
+msgid "ICMP timeout, ms"
+msgstr "Таймаут ICMP, мс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:192
+msgid "IMEI"
+msgstr "IMEI"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:209
+msgid "IP address"
+msgstr "IP-адрес"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:169
+msgid "IP mode"
+msgstr "Режим IP"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:247
+msgid "Inbox"
+msgstr "Входящие"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:170
+msgid ""
+"Incoming SMS are only received on the active SIM. Messages sent to the other slot "
+"are delivered by the operator once it becomes active."
+msgstr ""
+"Входящие SMS принимаются только на активной SIM. Сообщения на другой слот оператор "
+"доставит, когда он станет активным."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:377
+msgid "Inherit"
+msgstr "Наследовать"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:39
+msgid "Initialising modem"
+msgstr "Инициализация модема"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:349
+msgid "Input bias"
+msgstr "Подтяжка входа"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:419
+msgid "Inserted"
+msgstr "Вставлена"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:78
+msgid "Installed on the default route."
+msgstr "Установлено на маршрут по умолчанию."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:208
+msgid "Interface"
+msgstr "Интерфейс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:146
+msgid "Interface %s already exists"
+msgstr "Интерфейс %s уже существует"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:147
+msgid "Interface %s is missing in the network configuration"
+msgstr "Интерфейс %s отсутствует в конфигурации сети"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:54
+msgid "Interface address and the address assigned by the operator."
+msgstr "Адрес интерфейса и адрес, выданный оператором."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:122
+msgid "Interface name"
+msgstr "Имя интерфейса"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:112
+msgid "Keep modem powered on exit"
+msgstr "Не выключать модем при выходе"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:632
+msgid "Keys"
+msgstr "Ключи"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:20
+msgid "LTE Modem Settings"
+msgstr "LTE-модем. Настройки"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:128
+msgid "LTE Modem Status"
+msgstr "LTE-модем. Состояние"
+
+#: applications/luci-app-modemd/luasrc/controller/modemd.lua:7
+#: applications/luci-app-modemd/luasrc/controller/modemd.lua:10
+msgid "LTE-Modem"
+msgstr "LTE-модем"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:216
+msgid "Last error"
+msgstr "Последняя ошибка"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:50
+msgid "Leave empty for autodetection, for example ttyUSB1."
+msgstr "Оставьте пустым для автоопределения, например ttyUSB1."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:370
+msgid "Leave empty to inherit the default value."
+msgstr "Оставьте пустым для наследования значения по умолчанию."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:440
+msgid ""
+"Lets anyone bring the device online with a single cfg message while no SIM has an "
+"APN. The window closes by itself as soon as an APN is stored."
+msgstr ""
+"Позволяет любому вывести устройство в сеть одним сообщением cfg, пока ни на одной "
+"SIM нет APN. Окно закрывается само, как только APN сохранен."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:72
+msgid "Letters, digits, dot, underscore, hyphen."
+msgstr "Буквы, цифры, точка, подчеркивание, дефис."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:346
+msgid "Level meaning inserted"
+msgstr "Уровень сигнала при вставленной карте"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:50
+msgid "List every supported command."
+msgstr "Список всех поддерживаемых команд."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:56
+msgid "List slots with active marker, priority and card presence."
+msgstr "Список слотов: метка активного, приоритет и наличие карты."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:51
+msgid "Liveness check with current state and uptime."
+msgstr "Проверка отклика с текущим состоянием и временем в сети."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:117
+msgid "Log level"
+msgstr "Уровень логирования"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:35
+msgid "Looking for a serial port that answers AT commands."
+msgstr "Поиск последовательного порта, отвечающего на AT-команды."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:298
+msgid "Lower value means higher priority."
+msgstr "Меньшее значение означает более высокий приоритет."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:77
+msgid "Lower value wins."
+msgstr "Меньшее значение выигрывает."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:129
+msgid "Manual"
+msgstr "Вручную"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:246
+msgid "Maximum backoff, s"
+msgstr "Максимальная пауза, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:193
+msgid "Maximum provisioning attempts"
+msgstr "Максимум попыток настройки"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:201
+msgid "Message storage"
+msgstr "Хранилище сообщений"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:186
+msgid "Message text"
+msgstr "Текст сообщения"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:125
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:244
+msgid "Messages"
+msgstr "Сообщения"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:190
+msgid "Modem"
+msgstr "Модем"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:44
+msgid "Modem driver"
+msgstr "Драйвер модема"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:203
+msgid "Modem flash (ME)"
+msgstr "Память модема (ME)"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:21
+msgid ""
+"Modem initialisation is built into the daemon. Only SIM specific values, hardware "
+"wiring and policy are configured here."
+msgstr ""
+"Инициализация модема встроена в демон. Здесь настраиваются только значения для "
+"конкретных SIM, аппаратные подключения и политики."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:221
+msgid "Modem storage imported."
+msgstr "Хранилище модема импортировано."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:292
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:214
+msgid "Monitoring"
+msgstr "Мониторинг"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:294
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:230
+msgid "Name"
+msgstr "Имя"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:61
+msgid "Named fields. Only the listed fields are changed, the rest is kept."
+msgstr "Именованные поля. Изменяются только указанные поля, остальные остаются."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:28
+msgid "Network"
+msgstr "Сеть"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:91
+msgid "Network registration timeout, s"
+msgstr "Таймаут регистрации в сети, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:280
+msgid "No AT responses yet — the daemon has not completed a status cycle."
+msgstr "Ответов AT пока нет — демон не завершил цикл опроса."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:225
+msgid "No SIM slots reported."
+msgstr "Слоты SIM не обнаружены."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:659
+msgid "No commands have been processed yet."
+msgstr "Команды ещё не обрабатывались."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:261
+msgid "No messages."
+msgstr "Сообщений нет."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:107
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:304
+msgid "None"
+msgstr "Нет"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:633
+msgid "Notes"
+msgstr "Примечания"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:230
+msgid "Nothing is being sent."
+msgstr "Ничего не отправляется."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:326
+msgid "Numeric PLMN, for example 25001. Empty means automatic selection."
+msgstr "Числовой PLMN, например 25001. Пусто — автоматический выбор."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:80
+msgid "Numeric PLMN. Empty means automatic selection."
+msgstr "Числовой PLMN. Пусто — автоматический выбор."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:350
+msgid "Off"
+msgstr "Отключено"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:446
+msgid ""
+"One number per line. Compared by the last ten digits, so +7 and 8 forms match. Leave "
+"empty to allow read-only commands from anyone."
+msgstr ""
+"По одному номеру в строке. Сравнение по последним десяти цифрам, поэтому +7 и 8 "
+"совпадают. Пусто — команды чтения доступны всем."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:45
+msgid "Online"
+msgstr "В сети"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:221
+msgid "Only these numbers may trigger the handler. Empty means allow all."
+msgstr "Только эти номера могут вызывать обработчик. Пусто — разрешить всем."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:193
+msgid "Operator"
+msgstr "Оператор"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:325
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:80
+msgid "Operator lock"
+msgstr "Блокировка оператора"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:229
+msgid "Outbox"
+msgstr "Исходящие"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:317
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:83
+msgid "PDP context ID"
+msgstr "Идентификатор PDP-контекста"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:313
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:82
+msgid "PDP type"
+msgstr "Тип PDP"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:63
+msgid "PWRKEY GPIO"
+msgstr "GPIO PWRKEY"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:65
+msgid "PWRKEY active level"
+msgstr "Активный уровень PWRKEY"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:68
+msgid "PWRKEY pulse, ms"
+msgstr "Импульс PWRKEY, мс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:236
+msgid "Parts"
+msgstr "Частей"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:310
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:74
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:499
+msgid "Password"
+msgstr "Пароль"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:137
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:140
+msgid "Pause"
+msgstr "Пауза"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:340
+msgid "Paused"
+msgstr "Приостановлено"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:206
+msgid "Persist messages"
+msgstr "Сохранять сообщения"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:35
+msgid "Physical hub path, for example 1-1.4. Leave empty to match by VID/PID."
+msgstr "Физический путь хаба, например 1-1.4. Пусто — поиск по VID/PID."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:31
+msgid "Policy"
+msgstr "Политики"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:59
+msgid "Positional shorthand. Trailing fields may be omitted; use - to skip one."
+msgstr ""
+"Позиционное сокращение. Конечные поля можно опускать; используйте - для пропуска."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:243
+msgid "Postpone the revert if more traffic passed during the interval."
+msgstr "Отложить возврат, если за интервал прошло больше трафика."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:55
+msgid "Power GPIO"
+msgstr "GPIO питания"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:57
+msgid "Power active level"
+msgstr "Активный уровень питания"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:60
+msgid "Power off delay, ms"
+msgstr "Задержка выключения, мс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:67
+msgid "Power-cycle the module and run the full bring-up sequence."
+msgstr "Передёрнуть питание модуля и выполнить полную последовательность подъёма."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:30
+msgid "Powered off"
+msgstr "Питание выключено"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:31
+msgid "Powering down"
+msgstr "Выключение"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:41
+msgid "Preparing interface"
+msgstr "Подготовка интерфейса"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:232
+msgid "Present"
+msgstr "Наличие"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:297
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:77
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:231
+msgid "Priority"
+msgstr "Приоритет"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:171
+msgid "Private (modem NAT)"
+msgstr "Приватный (NAT модема)"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:257
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:362
+msgid "Probe interval, s"
+msgstr "Интервал проверки, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:35
+msgid "Probing AT ports"
+msgstr "Поиск AT-портов"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:82
+msgid "Protocol of the data connection."
+msgstr "Протокол передачи данных."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:166
+msgid "Provision USBNET"
+msgstr "Настройка USBNET"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:36
+msgid "Provisioning USBNET"
+msgstr "Настройка USBNET"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:172
+msgid "Public (IP passthrough)"
+msgstr "Публичный (проброс IP)"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:350
+msgid "Pull-down"
+msgstr "Подтяжка к земле"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:350
+msgid "Pull-up"
+msgstr "Подтяжка к питанию"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:201
+msgid "Queued for sending."
+msgstr "Поставлено в очередь отправки."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:71
+msgid "RESET GPIO"
+msgstr "GPIO RESET"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:73
+msgid "RESET active level"
+msgstr "Активный уровень RESET"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:76
+msgid "RESET pulse, ms"
+msgstr "Импульс RESET, мс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:53
+msgid "RSRP, RSRQ, SINR, CSQ and operator."
+msgstr "RSRP, RSRQ, SINR, CSQ и оператор."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:206
+msgid "RSRQ / SINR"
+msgstr "RSRQ / SINR"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:320
+msgid "Radio access technology"
+msgstr "Технология радиодоступа"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:79
+msgid "Radio technology"
+msgstr "Технология радио"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:310
+msgid "Raw AT responses"
+msgstr "Сырые ответы AT"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:241
+msgid "Re-dial"
+msgstr "Переподключить"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:248
+msgid "Re-dial failed:"
+msgstr "Не удалось переподключить:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:245
+msgid "Re-dial requested."
+msgstr "Запрошено переподключение."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:68
+msgid "Reboot the router three seconds after the reply is sent."
+msgstr "Перезагрузить роутер через три секунды после отправки ответа."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:216
+msgid "Receive handler"
+msgstr "Обработчик получения"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:55
+msgid "Received and transmitted totals plus session uptime."
+msgstr "Объёмы приёма и передачи и время сессии."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:183
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:234
+msgid "Recipient"
+msgstr "Получатель"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:251
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:643
+msgid "Refresh"
+msgstr "Обновить"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:306
+msgid "Refresh AT now"
+msgstr "Обновить AT сейчас"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:147
+msgid "Refresh now"
+msgstr "Обновить сейчас"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:40
+msgid "Registering on network"
+msgstr "Регистрация в сети"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:468
+msgid "Remote command settings applied."
+msgstr "Настройки удалённых команд применены."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:125
+msgid "Remote commands"
+msgstr "Удалённые команды"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:41
+msgid "Renaming the network device and bringing the link up."
+msgstr "Переименование сетевого устройства и поднятие линка."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:335
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:667
+msgid "Reply"
+msgstr "Ответить"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:438
+msgid "Reply language"
+msgstr "Язык ответов"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:437
+msgid "Reply to the sender"
+msgstr "Отвечать отправителю"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:43
+msgid "Requesting address"
+msgstr "Запрос адреса"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:441
+msgid "Required prefix"
+msgstr "Обязательный префикс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:266
+msgid "Reset failed:"
+msgstr "Не удалось сбросить:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:252
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:254
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:259
+msgid "Reset modem"
+msgstr "Сбросить модем"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:33
+msgid "Reset released, the module is starting up."
+msgstr "Сброс снят, модуль запускается."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:263
+msgid "Reset requested."
+msgstr "Запрошен сброс."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:37
+msgid "Restarting after setup"
+msgstr "Перезапуск после настройки"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:666
+msgid "Result"
+msgstr "Результат"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:140
+msgid "Resume"
+msgstr "Возобновить"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:238
+msgid "Revert check interval, s"
+msgstr "Интервал проверки возврата, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:242
+msgid "Revert traffic threshold, KB"
+msgstr "Порог трафика для возврата, КБ"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:234
+msgid "Revert when a higher priority SIM is inserted"
+msgstr "Возврат при вставке SIM с более высоким приоритетом"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:332
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:78
+msgid "Route metric"
+msgstr "Метрика маршрута"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:573
+msgid "Run"
+msgstr "Выполнить"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:581
+msgid "Running…"
+msgstr "Выполняется…"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:564
+msgid ""
+"Runs the command handler locally: no SMS is sent and no configuration is written. "
+"The allow list, prefix and PIN are enforced exactly as for a real message."
+msgstr ""
+"Запускает обработчик локально: SMS не отправляется и конфигурация не записывается. "
+"Список разрешённых, префикс и PIN проверяются так же, как для настоящего сообщения."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:269
+msgid "SIM"
+msgstr "SIM"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:328
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:75
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:500
+msgid "SIM PIN"
+msgstr "SIM PIN-код"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:204
+msgid "SIM card (SM)"
+msgstr "SIM-карты (SM)"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:281
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:222
+msgid "SIM cards"
+msgstr "SIM-карты"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:90
+msgid "SIM ready timeout, s"
+msgstr "Таймаут готовности SIM, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:339
+msgid "SIM select GPIO"
+msgstr "GPIO выбора SIM"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:341
+msgid "SIM select level"
+msgstr "Уровень выбора SIM"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:406
+msgid "SIM switch failed:"
+msgstr "Не удалось переключить SIM:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:403
+msgid "SIM switch requested."
+msgstr "Запрошено переключение SIM."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:30
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:117
+msgid "SMS"
+msgstr "SMS"
+
+#: applications/luci-app-modemd/luasrc/controller/modemd.lua:4
+msgid "SMS Control"
+msgstr "Управление SMS"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:448
+msgid "Save & Apply"
+msgstr "Сохранить и применить"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:399
+msgid "Select"
+msgstr "Выбрать"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:32
+msgid "Selecting SIM"
+msgstr "Выбор SIM"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:191
+msgid "Send"
+msgstr "Отправить"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:398
+msgid ""
+"Send a command as a plain SMS to the active SIM. Read-only commands work "
+"immediately; control commands require the sender in the allow list, or a command PIN "
+"when the allow list is empty."
+msgstr ""
+"Отправьте команду обычным SMS на активную SIM. Команды чтения работают сразу; "
+"команды управления требуют номера в списке разрешённых либо PIN команды, если список "
+"пуст."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:205
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:209
+msgid "Send failed:"
+msgstr "Ошибка отправки:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:558
+msgid ""
+"Send this text from your phone to the SIM installed in the device. The reply is sent "
+"before the modem reconnects."
+msgstr ""
+"Отправьте этот текст со своего телефона на SIM, установленную в устройстве. Ответ "
+"отправляется до переподключения модема."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:570
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:664
+msgid "Sender"
+msgstr "Отправитель"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:247
+msgid "Sent"
+msgstr "Отправленные"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:52
+msgid "Service AT port"
+msgstr "Сервисный AT-порт"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:76
+msgid "Set automatically to PAP when a user or password is given."
+msgstr "Автоматически устанавливается в PAP, если указано имя пользователя или пароль."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:84
+msgid "Set automatically when an APN is written."
+msgstr "Устанавливается автоматически при записи APN."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:400
+msgid "Settings"
+msgstr "Настройки"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:620
+msgid "Setup fields"
+msgstr "Поля настройки"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:479
+msgid "Setup message builder"
+msgstr "Конструктор сообщений настройки"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:255
+msgid "Show"
+msgstr "Показать"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:81
+msgid "Shown in the interface and in replies."
+msgstr "Отображается в интерфейсе и в ответах."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:195
+msgid "Signal"
+msgstr "Сигнал"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:229
+msgid "Skip absent SIM cards"
+msgstr "Пропускать отсутствующие SIM-карты"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:493
+msgid "Slot %s"
+msgstr "Слот %s"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:42
+msgid "Starting the packet data connection."
+msgstr "Запуск пакетного соединения передачи данных."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:235
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:184
+msgid "State"
+msgstr "Состояние"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:52
+msgid "State, SIM, operator, signal, addresses and uptime."
+msgstr "Состояние, SIM, оператор, сигнал, адреса и время в сети."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:263
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:368
+msgid "Status polling interval, s"
+msgstr "Интервал опроса состояния, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:207
+msgid "Store the message spool under /etc instead of /tmp."
+msgstr "Хранить очередь сообщений в /etc вместо /tmp."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:268
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:376
+msgid "Success criterion"
+msgstr "Критерий успеха"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:65
+msgid "Switch the active SIM. The link drops for about 30 seconds."
+msgstr "Переключить активную SIM. Связь прервётся примерно на 30 секунд."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:32
+msgid "Switching the SIM multiplexer to the selected slot."
+msgstr "Переключение мультиплексора SIM на выбранный слот."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:223
+msgid "Sync failed:"
+msgstr "Ошибка синхронизации:"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:210
+msgid "Sync interval, s"
+msgstr "Интервал синхронизации, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:213
+msgid "Sync with modem"
+msgstr "Синхронизировать с модемом"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:272
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:379
+msgid "TCP only"
+msgstr "Только TCP"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:277
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:385
+msgid "TCP targets"
+msgstr "Цели TCP"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:259
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:364
+msgid "TCP timeout, ms"
+msgstr "Таймаут TCP, мс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:66
+msgid "Tear down the data call and dial again on the same SIM."
+msgstr "Разорвать соединение и набрать заново на той же SIM."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:268
+msgid "Text"
+msgstr "Текст"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:120
+msgid ""
+"The SMS subsystem is not ready yet. Wait for the modem to reach the online state."
+msgstr "Подсистема SMS ещё не готова. Дождитесь перехода модема в состояние «в сети»."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:123
+msgid "The discovered network device is renamed to this stable name."
+msgstr "Обнаруженное сетевое устройство переименовывается в это стабильное имя."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:45
+msgid "The link is up and connectivity checks are running."
+msgstr "Канал поднят, выполняются проверки доступности."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:30
+msgid "The module is held in reset or its supply is switched off."
+msgstr "Модуль удерживается в сбросе или его питание отключено."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:255
+msgid ""
+"The module is powered down and the whole bring-up sequence runs again. The "
+"connection drops for roughly half a minute."
+msgstr ""
+"Модуль будет выключен, и вся последовательность подъёма выполнится заново. Связь "
+"прервётся примерно на полминуты."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:37
+msgid "The module resets itself to apply the new settings."
+msgstr "Модуль перезагружается, чтобы применить новые параметры."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:329
+msgid "Three wrong attempts will lock the card with PUK."
+msgstr "Три неверные попытки заблокируют карту PUK-кодом."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:266
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:663
+msgid "Time"
+msgstr "Время"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:212
+msgid "Total transferred"
+msgstr "Всего передано"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:211
+msgid "Traffic"
+msgstr "Трафик"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:79
+msgid "Translated to the modem specific command by the driver."
+msgstr "Транслируется в специфичную для модема команду драйвером."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:562
+msgid "Try a command"
+msgstr "Проверить команду"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:34
+msgid "USB device path"
+msgstr "Путь USB-устройства"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:99
+msgid "USB enumeration timeout, s"
+msgstr "Таймаут перечисления USB, с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:182
+msgid "USB network mode"
+msgstr "Режим USB-сети"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:188
+msgid "USB network port"
+msgstr "Порт USB-сети"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:41
+msgid "USB product ID"
+msgstr "USB Product ID"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:83
+msgid "USB settle time, ms"
+msgstr "Время стабилизации USB, мс"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:38
+msgid "USB vendor ID"
+msgstr "USB Vendor ID"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:29
+msgid "USBNET"
+msgstr "USBNET"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:247
+msgid "Unread"
+msgstr "Непрочитанные"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:332
+msgid "Unrecognised daemon state."
+msgstr "Нераспознанное состояние демона."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:538
+msgid "Update failed"
+msgstr "Не удалось обновить"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:340
+msgid "Updated"
+msgstr "Обновлено"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:215
+msgid "Uptime"
+msgstr "Время в сети"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:638
+msgid ""
+"Use - as a value to erase a stored field. Slot tokens: 1, 2, sim1, sim2, both. "
+"Without a slot token the first slot is used."
+msgstr ""
+"Используйте - в качестве значения для стирания сохраненного поля. Токены слотов: 1, "
+"2, sim1, sim2, both. Без токена слота используется первый слот."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:114
+msgid "Use hardware watchdog"
+msgstr "Использовать аппаратный watchdog"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:53
+msgid "Used for status polling and SMS. Leave empty for autodetection."
+msgstr "Используется для опроса состояния и SMS. Оставьте пустым для автоопределения."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:307
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:73
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:498
+msgid "User name"
+msgstr "Имя пользователя"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:251
+msgid "Values used by every SIM that does not override them."
+msgstr "Значения для каждой SIM, если они не переопределены."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:213
+msgid "Voltage / Temperature"
+msgstr "Питание / температура"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:46
+msgid "Waiting before the next bring-up attempt."
+msgstr "Ожидание перед следующей попыткой подъёма."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:44
+msgid "Waiting for IP"
+msgstr "Ожидание IP"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:38
+msgid "Waiting for SIM"
+msgstr "Ожидание SIM"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:34
+msgid "Waiting for USB"
+msgstr "Ожидание USB"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:44
+msgid "Waiting for the address to appear on the interface."
+msgstr "Ожидание появления адреса на интерфейсе."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:34
+msgid "Waiting for the module to appear on the USB bus."
+msgstr "Ожидание появления модуля на шине USB."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:40
+msgid "Waiting for the module to register with the operator."
+msgstr "Ожидание регистрации модуля у оператора."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:38
+msgid "Waiting until the card reports READY."
+msgstr "Ожидание состояния READY от карты."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:442
+msgid ""
+"When set, messages must start with this word. Anything else is ignored silently."
+msgstr ""
+"Если задан, сообщения должны начинаться с этого слова. Остальные молча игнорируются."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:444
+msgid "When set, the PIN must precede the command, for example: 1234 status"
+msgstr "Если задан, PIN должен идти перед командой, например: 1234 status"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:74
+msgid "Wrap in double quotes if it contains spaces."
+msgstr "Заключите в двойные кавычки, если содержит пробелы."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:36
+msgid "Writing USB network settings into the module memory."
+msgstr "Запись параметров USB-сети в память модуля."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:167
+msgid "Writing these settings resets the modem. They are stored in the modem NVRAM."
+msgstr "Запись этих настроек сбрасывает модем. Они сохраняются в NVRAM модема."
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:360
+msgid "absent"
+msgstr "нет"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:359
+msgid "carrier"
+msgstr "несущая"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:369
+msgid "checks passed"
+msgstr "успешных проверок"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:606
+msgid "control"
+msgstr "управление"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:368
+msgid "disabled"
+msgstr "отключено"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:368
+msgid "enabled"
+msgstr "включено"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:305
+msgid "failed"
+msgstr "ошибка"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:370
+msgid "failed checks"
+msgstr "провалов подряд"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:278
+msgid "host:port, optionally host:port|request|expected substring"
+msgstr "хост:порт, опционально хост:порт|запрос|ожидаемая подстрока"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:132
+msgid "netifd interface"
+msgstr "интерфейс netifd"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:360
+msgid "present"
+msgstr "есть"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:342
+msgid "priority"
+msgstr "приоритет"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:306
+msgid "queued"
+msgstr "в очереди"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:606
+msgid "read-only"
+msgstr "чтение"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-status.js:152
+msgid "s"
+msgstr "с"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:306
+msgid "sending"
+msgstr "отправляется"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:305
+msgid "sent"
+msgstr "отправлено"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-sms.js:687
+msgid "test"
+msgstr "тест"
+
+#: applications/luci-app-modemd/htdocs/luci-static/resources/view/modemd-settings.js:135
+msgid "udhcpc script"
+msgstr "скрипт udhcpc"

@@ -1,0 +1,33 @@
+{
+	"luci-app-modemd": {
+		"description": "Grant access to the LTE modem manager",
+		"read": {
+			"ubus": {
+				"modemd": [
+					"status", "sims", "gpio",
+					"sms_list", "sms_outbox", "sms_ctrl_log"
+				],
+				"luci.modemd": [
+					"status", "sims", "gpio",
+					"sms_list", "sms_outbox", "sms_ctrl_log"
+				]
+			},
+			"uci": [ "modemd" ]
+		},
+		"write": {
+			"ubus": {
+				"modemd": [
+					"switch", "reset", "redial", "reload", "loglevel", "at",
+					"sms_send", "sms_sync", "sms_mark", "sms_delete",
+					"sms_ctrl_clear", "sms_ctrl_test"
+				],
+				"luci.modemd": [
+					"switch", "reset", "redial", "reload", "loglevel", "at",
+					"sms_send", "sms_sync", "sms_mark", "sms_delete",
+					"sms_ctrl_clear", "sms_ctrl_test"
+				]
+			},
+			"uci": [ "modemd" ]
+		}
+	}
+}
