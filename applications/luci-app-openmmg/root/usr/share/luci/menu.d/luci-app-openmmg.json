@@ -1,0 +1,14 @@
+{
+	"admin/services/openmmg": {
+		"title": "MQTT-Modbus Gateway",
+		"order": 60,
+		"action": {
+			"type": "view",
+			"path": "openmmg/settings"
+		},
+		"depends": {
+			"acl": [ "luci-app-openmmg" ],
+			"uci": { "openmmg": true }
+		}
+	}
+}

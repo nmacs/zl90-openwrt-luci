@@ -1,0 +1,9 @@
+#!/bin/sh
+uci -q batch <<-EOF >/dev/null
+	delete ucitrack.@openmmg[-1]
+	add ucitrack openmmg
+	set ucitrack.@openmmg[-1].init=openmmg
+	commit ucitrack
+EOF
+rm -rf /tmp/luci-indexcache /tmp/luci-modulecache
+exit 0

@@ -1,0 +1,17 @@
+{
+	"luci-app-openmmg": {
+		"description": "Grant access to Open Modbus Gateway configuration",
+		"read": {
+			"uci": [ "openmmg" ],
+			"ubus": {
+				"luci": [ "getInitList" ]
+			}
+		},
+		"write": {
+			"uci": [ "openmmg" ],
+			"ubus": {
+				"luci": [ "setInitAction" ]
+			}
+		}
+	}
+}

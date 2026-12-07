@@ -1,0 +1,428 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.3\n"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:194
+msgid ""
+"1-247 overrides the slave ID from requests. Empty or 0 = use the requested "
+"ID."
+msgstr ""
+"Значение 1-247 переопределяет ID ведомого устройства (slave ID) из запросов. "
+"Пусто или 0 = использовать запрошенный ID."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:200
+msgid "Access rules"
+msgstr "Правила доступа"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:299
+msgid "Action failed: %s"
+msgstr "Действие не выполнено: %s"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:205
+msgid "Add rule"
+msgstr "Добавить правило"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:152
+msgid "Add serial port"
+msgstr "Добавить последовательный порт"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:50
+msgid "Advanced"
+msgstr "Дополнительно"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:48
+msgid "Authentication"
+msgstr "Аутентификация"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:83
+msgid ""
+"Avoid quote characters in the password: the gateway config parser is strict."
+msgstr ""
+"Избегайте использования кавычек в пароле: парсер конфигурации шлюза строг к "
+"синтаксису."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:171
+msgid "Baud rate"
+msgstr "Скорость передачи (бод)"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:52
+msgid "Broker host"
+msgstr "Адрес брокера"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:57
+msgid "Broker port"
+msgstr "Порт брокера"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:91
+msgid "CA certificate (PEM)"
+msgstr "CA-сертификат (PEM)"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:123
+msgid "Clean session"
+msgstr "Очистка сессии"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:87
+msgid "Client ID"
+msgstr "ID клиента"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:96
+msgid "Client certificate"
+msgstr "Сертификат клиента"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:101
+msgid "Client key"
+msgstr "Ключ клиента"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:183
+msgid "Data bits"
+msgstr "Биты данных"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:128
+msgid "Default (3.1.1)"
+msgstr "По умолчанию (3.1.1)"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:106
+msgid "Default (tlsv1.2)"
+msgstr "По умолчанию (tlsv1.2)"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:167
+msgid "Device"
+msgstr "Устройство"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:321
+msgid "Disable at boot"
+msgstr "Отключить при загрузке"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:111
+msgid "Disable only for debugging."
+msgstr "Отключайте только для отладки."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:88
+msgid "Empty = auto-generated openmmg_client_<pid>."
+msgstr "Пусто = автоматически генерируется openmmg_client_<pid>."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:321
+msgid "Enable at boot"
+msgstr "Включить при загрузке"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:178
+msgid "Even"
+msgstr "Четный"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:193
+msgid "Fixed slave ID"
+msgstr "Фиксированный slave ID"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:256
+msgid "Function"
+msgstr "Функция"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:47
+msgid "General"
+msgstr "Общие"
+
+#: applications/luci-app-openmmg/root/usr/share/rpcd/acl.d/luci-app-openmmg.json:3
+msgid "Grant access to Open Modbus Gateway configuration"
+msgstr "Предоставить доступ к конфигурации Open Modbus Gateway"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:154
+msgid "ID"
+msgstr "ID"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:163
+msgid "ID must be unique"
+msgstr "ID должен быть уникальным"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:159
+msgid "ID must not be empty"
+msgstr "ID не должен быть пустым"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:208
+msgid ""
+"IPv6 or IPv4-mapped CIDR: ::ffff:192.168.1.10/128 (one host), ::"
+"ffff:192.168.1.0/120 (a /24), or an exact hostname. Mutually exclusive with "
+"serial gateway."
+msgstr ""
+"IPv6 или IPv4-mapped CIDR: ::ffff:192.168.1.10/128 (один хост), ::"
+"ffff:192.168.1.0/120 (подсеть /24) или точное имя хоста. Взаимоисключается с "
+"последовательным шлюзом."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:134
+msgid "Keepalive, s"
+msgstr "Keepalive, с"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:279
+msgid "Lua automation"
+msgstr "Автоматизация на Lua"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:44
+msgid "MQTT broker"
+msgstr "MQTT брокер"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:41
+msgid ""
+"MQTT to Modbus TCP/RTU gateway. A request must match an access rule before "
+"it reaches a device."
+msgstr ""
+"Шлюз из MQTT в Modbus TCP/RTU. Запрос должен соответствовать правилу "
+"доступа, прежде чем он достигнет устройства."
+
+#: applications/luci-app-openmmg/root/usr/share/luci/menu.d/luci-app-openmmg.json:3
+msgid "MQTT-Modbus Gateway"
+msgstr "MQTT-Modbus шлюз"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:142
+msgid "Max. concurrent requests"
+msgstr "Макс. одновременных запросов"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:201
+msgid ""
+"No rule = no access. TCP and serial rules are separate. Register addresses "
+"are one-based."
+msgstr ""
+"Нет правила = нет доступа. Правила для TCP и последовательного порта "
+"раздельны. Адреса регистров начинаются с 1."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:177
+msgid "None"
+msgstr "Нет"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:238
+msgid ""
+"Number, range or list: 502, 5020-5025. Empty = any port. TCP rules only."
+msgstr ""
+"Число, диапазон или список: 502, 5020-5025. Пусто = любой порт. Только для "
+"правил TCP."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:179
+msgid "Odd"
+msgstr "Нечетный"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:269
+msgid "One-based; number, range or list, e.g. 1-100 or 1-10, 40001-40010."
+msgstr ""
+"Нумерация с 1; число, диапазон или список, например, 1-100 или 1-10, "
+"40001-40010."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:40
+msgid "Open Modbus Gateway"
+msgstr "Open Modbus Gateway"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:280
+msgid ""
+"Optional script. Requires the package built with Lua support, otherwise the "
+"daemon refuses to start."
+msgstr ""
+"Необязательный скрипт. Требует, чтобы пакет был собран с поддержкой Lua, "
+"иначе демон откажется запускаться."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:97
+msgid ""
+"Optional; must be set together with the client key and a CA certificate."
+msgstr ""
+"Необязательно; должно быть установлено вместе с ключом клиента и CA-"
+"сертификатом."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:176
+msgid "Parity"
+msgstr "Четность"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:82
+msgid "Password"
+msgstr "Пароль"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:248
+msgid "Ports can only be set for TCP rules"
+msgstr "Порты можно задавать только для правил TCP"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:127
+msgid "Protocol version"
+msgstr "Версия протокола"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:115
+msgid "QoS"
+msgstr "QoS"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:257
+msgid "Read coils"
+msgstr "Чтение катушек (coils)"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:258
+msgid "Read discrete inputs"
+msgstr "Чтение дискретных входов"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:259
+msgid "Read holding registers"
+msgstr "Чтение регистров хранения (holding registers)"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:260
+msgid "Read input registers"
+msgstr "Чтение входных регистров (input registers)"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:138
+msgid "Reconnect delay, s"
+msgstr "Задержка переподключения, с"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:268
+msgid "Register range"
+msgstr "Диапазон регистров"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:75
+msgid "Request and response topics must differ"
+msgstr "Топики запроса и ответа должны отличаться"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:62
+msgid "Request topic"
+msgstr "Топик запроса"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:67
+msgid "Response topic"
+msgstr "Топик ответа"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:318
+msgid "Restart"
+msgstr "Перезапустить"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:119
+msgid "Retain replies"
+msgstr "Флаг Retain для ответов"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:284
+msgid "Script path"
+msgstr "Путь к скрипту"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:220
+msgid "Serial gateway"
+msgstr "Последовательный шлюз"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:147
+msgid "Serial gateways (Modbus RTU)"
+msgstr "Последовательные шлюзы (Modbus RTU)"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:148
+msgid ""
+"Serial ports referenced by rules via their ID. Line settings always come "
+"from this configuration, never from MQTT."
+msgstr ""
+"Последовательные порты, на которые ссылаются правила через их ID. Настройки "
+"линии всегда берутся из этой конфигурации и никогда из MQTT."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:315
+msgid "Service status"
+msgstr "Статус службы"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:216
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:233
+msgid "Set either TCP target or serial gateway"
+msgstr "Укажите либо цель TCP, либо последовательный шлюз"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:214
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:231
+msgid "Set either TCP target or serial gateway, not both"
+msgstr "Укажите либо цель TCP, либо последовательный шлюз, но не оба сразу"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:92
+msgid "Setting this path enables TLS for the broker connection."
+msgstr "Указание этого пути включает TLS для соединения с брокером."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:252
+msgid "Slave ID"
+msgstr "Slave ID"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:317
+msgid "Start"
+msgstr "Запустить"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:319
+msgid "Stop"
+msgstr "Остановить"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:188
+msgid "Stop bits"
+msgstr "Стоповые биты"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:237
+msgid "TCP port(s)"
+msgstr "TCP порт(ы)"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:207
+msgid "TCP target"
+msgstr "Цель TCP"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:49
+msgid "TLS"
+msgstr "TLS"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:105
+msgid "TLS version"
+msgstr "Версия TLS"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:68
+msgid "Topic for replies. Must not overlap the request topic."
+msgstr "Топик для ответов. Не должен совпадать с топиком запроса."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:63
+msgid "Topic the gateway listens on. Wildcards (+, #) are allowed."
+msgstr ""
+"Топик, который прослушивает шлюз. Допускаются подстановочные знаки (+, #)."
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:274
+msgid "Use numbers, ranges and commas, e.g. 1-100"
+msgstr "Используйте числа, диапазоны и запятые, например, 1-100"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:245
+msgid "Use numbers, ranges and commas, e.g. 502, 5020-5025"
+msgstr "Используйте числа, диапазоны и запятые, например, 502, 5020-5025"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:79
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:110
+msgid "Verify broker certificate"
+msgstr "Проверять сертификат брокера"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:263
+msgid "Write multiple coils"
+msgstr "Запись нескольких катушек"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:264
+msgid "Write multiple registers"
+msgstr "Запись нескольких регистров"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:261
+msgid "Write single coil"
+msgstr "Запись одной катушки"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:262
+msgid "Write single register"
+msgstr "Запись одного регистра"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:291
+msgid "disabled at boot"
+msgstr "отключено при загрузке"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:291
+msgid "enabled at boot"
+msgstr "включено при загрузке"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:290
+msgid "running"
+msgstr "работает"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:290
+msgid "stopped"
+msgstr "остановлено"
+
+#: applications/luci-app-openmmg/htdocs/luci-static/resources/view/openmmg/settings.js:221
+msgid "— none (TCP rule) —"
+msgstr "— нет (правило TCP) —"
